@@ -1,0 +1,526 @@
+[
+    {
+        "id": "EX0ce4fa096aa14d17b250a4f37f10d4d0",
+        "type": "extensions",
+        "attributes": {
+            "created_at": "2025-03-13T12:26:20.883Z",
+            "deleted_at": null,
+            "dirty": false,
+            "enabled": true,
+            "name": "constant-dataelement",
+            "published": false,
+            "published_at": null,
+            "revision_number": 0,
+            "updated_at": "2025-03-13T12:26:20.883Z",
+            "created_by_email": "riteshg@adobe.com",
+            "created_by_display_name": "Ritesh Virendra Gupta",
+            "updated_by_email": "riteshg@adobe.com",
+            "updated_by_display_name": "Ritesh Virendra Gupta",
+            "delegate_descriptor_id": null,
+            "display_name": "Constant Data Element",
+            "review_status": "unsubmitted",
+            "version": "1.0.2",
+            "settings": "{}"
+        },
+        "relationships": {
+            "libraries": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX0ce4fa096aa14d17b250a4f37f10d4d0/libraries"
+                }
+            },
+            "revisions": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX0ce4fa096aa14d17b250a4f37f10d4d0/revisions"
+                }
+            },
+            "notes": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX0ce4fa096aa14d17b250a4f37f10d4d0/notes"
+                }
+            },
+            "property": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX0ce4fa096aa14d17b250a4f37f10d4d0/property"
+                },
+                "data": {
+                    "id": "PRe9404afeadee4bc9a888a659da6a4050",
+                    "type": "properties"
+                }
+            },
+            "origin": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX0ce4fa096aa14d17b250a4f37f10d4d0/origin"
+                },
+                "data": {
+                    "id": "EX0ce4fa096aa14d17b250a4f37f10d4d0",
+                    "type": "extensions"
+                }
+            },
+            "updated_with_extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX0ce4fa096aa14d17b250a4f37f10d4d0/updated_with_extension_package"
+                },
+                "data": {
+                    "id": "EP1a4ace95e61f4d88ac9cfd108fc62d76",
+                    "type": "extension_packages"
+                }
+            },
+            "extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX0ce4fa096aa14d17b250a4f37f10d4d0/extension_package"
+                },
+                "data": {
+                    "id": "EP1a4ace95e61f4d88ac9cfd108fc62d76",
+                    "type": "extension_packages"
+                }
+            }
+        },
+        "links": {
+            "property": "https://reactor.adobe.io/properties/PRe9404afeadee4bc9a888a659da6a4050",
+            "origin": "https://reactor.adobe.io/extensions/EX0ce4fa096aa14d17b250a4f37f10d4d0",
+            "self": "https://reactor.adobe.io/extensions/EX0ce4fa096aa14d17b250a4f37f10d4d0",
+            "extension_package": "https://reactor.adobe.io/extension_packages/EP1a4ace95e61f4d88ac9cfd108fc62d76",
+            "latest_extension_package": "https://reactor.adobe.io/extension_packages/EP1a4ace95e61f4d88ac9cfd108fc62d76"
+        },
+        "meta": {
+            "latest_revision_number": 1
+        }
+    },
+    {
+        "id": "EX1c4e72f2752a4fc2a69bceb374e8f9ab",
+        "type": "extensions",
+        "attributes": {
+            "created_at": "2023-02-28T13:30:38.743Z",
+            "deleted_at": null,
+            "dirty": false,
+            "enabled": true,
+            "name": "calltrackingmetrics",
+            "published": false,
+            "published_at": null,
+            "revision_number": 0,
+            "updated_at": "2025-03-13T12:24:49.395Z",
+            "created_by_email": "riteshg@adobe.com",
+            "created_by_display_name": "Ritesh Gupta",
+            "updated_by_email": "riteshg@adobe.com",
+            "updated_by_display_name": "Ritesh Virendra Gupta",
+            "delegate_descriptor_id": "calltrackingmetrics::extensionConfiguration::config",
+            "display_name": "CallTrackingMetrics",
+            "review_status": "unsubmitted",
+            "version": "1.2.0",
+            "settings": "{\"embedScript\":\"asdfdsa\"}"
+        },
+        "relationships": {
+            "libraries": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1c4e72f2752a4fc2a69bceb374e8f9ab/libraries"
+                }
+            },
+            "revisions": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1c4e72f2752a4fc2a69bceb374e8f9ab/revisions"
+                }
+            },
+            "notes": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1c4e72f2752a4fc2a69bceb374e8f9ab/notes"
+                }
+            },
+            "property": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1c4e72f2752a4fc2a69bceb374e8f9ab/property"
+                },
+                "data": {
+                    "id": "PRe9404afeadee4bc9a888a659da6a4050",
+                    "type": "properties"
+                }
+            },
+            "origin": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1c4e72f2752a4fc2a69bceb374e8f9ab/origin"
+                },
+                "data": {
+                    "id": "EX1c4e72f2752a4fc2a69bceb374e8f9ab",
+                    "type": "extensions"
+                }
+            },
+            "updated_with_extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1c4e72f2752a4fc2a69bceb374e8f9ab/updated_with_extension_package"
+                },
+                "data": {
+                    "id": "EPc2728b1b1ed84e4da6e596950b787064",
+                    "type": "extension_packages"
+                }
+            },
+            "extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1c4e72f2752a4fc2a69bceb374e8f9ab/extension_package"
+                },
+                "data": {
+                    "id": "EPc2728b1b1ed84e4da6e596950b787064",
+                    "type": "extension_packages"
+                }
+            }
+        },
+        "links": {
+            "property": "https://reactor.adobe.io/properties/PRe9404afeadee4bc9a888a659da6a4050",
+            "origin": "https://reactor.adobe.io/extensions/EX1c4e72f2752a4fc2a69bceb374e8f9ab",
+            "self": "https://reactor.adobe.io/extensions/EX1c4e72f2752a4fc2a69bceb374e8f9ab",
+            "extension_package": "https://reactor.adobe.io/extension_packages/EPc2728b1b1ed84e4da6e596950b787064",
+            "latest_extension_package": "https://reactor.adobe.io/extension_packages/EPc2728b1b1ed84e4da6e596950b787064"
+        },
+        "meta": {
+            "latest_revision_number": 3
+        }
+    },
+    {
+        "id": "EX602574b0cb4a432dbbbc616b0d0759d7",
+        "type": "extensions",
+        "attributes": {
+            "created_at": "2021-05-01T10:35:58.124Z",
+            "deleted_at": null,
+            "dirty": false,
+            "enabled": true,
+            "name": "gcoe-adobe-client-data-layer",
+            "published": false,
+            "published_at": null,
+            "revision_number": 0,
+            "updated_at": "2021-10-19T06:06:50.672Z",
+            "created_by_email": "ritegupt@adobe.com",
+            "created_by_display_name": "Ritesh Gupta",
+            "updated_by_email": "mahesh.vangala@tadigital.com",
+            "updated_by_display_name": "Mahesh Vangala",
+            "delegate_descriptor_id": "gcoe-adobe-client-data-layer::extensionConfiguration::config",
+            "display_name": "Adobe Client Data Layer",
+            "review_status": "unsubmitted",
+            "version": "2.0.3",
+            "settings": "{\"dataLayerName\":\"adobeDataLayer\",\"injectLibrary\":true}"
+        },
+        "relationships": {
+            "libraries": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX602574b0cb4a432dbbbc616b0d0759d7/libraries"
+                }
+            },
+            "revisions": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX602574b0cb4a432dbbbc616b0d0759d7/revisions"
+                }
+            },
+            "notes": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX602574b0cb4a432dbbbc616b0d0759d7/notes"
+                }
+            },
+            "property": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX602574b0cb4a432dbbbc616b0d0759d7/property"
+                },
+                "data": {
+                    "id": "PRe9404afeadee4bc9a888a659da6a4050",
+                    "type": "properties"
+                }
+            },
+            "origin": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX602574b0cb4a432dbbbc616b0d0759d7/origin"
+                },
+                "data": {
+                    "id": "EX602574b0cb4a432dbbbc616b0d0759d7",
+                    "type": "extensions"
+                }
+            },
+            "updated_with_extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX602574b0cb4a432dbbbc616b0d0759d7/updated_with_extension_package"
+                },
+                "data": {
+                    "id": "EP6e4c031a8b7640d7ac3fab013fa28b17",
+                    "type": "extension_packages"
+                }
+            },
+            "extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX602574b0cb4a432dbbbc616b0d0759d7/extension_package"
+                },
+                "data": {
+                    "id": "EP6e4c031a8b7640d7ac3fab013fa28b17",
+                    "type": "extension_packages"
+                }
+            }
+        },
+        "links": {
+            "property": "https://reactor.adobe.io/properties/PRe9404afeadee4bc9a888a659da6a4050",
+            "origin": "https://reactor.adobe.io/extensions/EX602574b0cb4a432dbbbc616b0d0759d7",
+            "self": "https://reactor.adobe.io/extensions/EX602574b0cb4a432dbbbc616b0d0759d7",
+            "extension_package": "https://reactor.adobe.io/extension_packages/EP6e4c031a8b7640d7ac3fab013fa28b17",
+            "latest_extension_package": "https://reactor.adobe.io/extension_packages/EP6e4c031a8b7640d7ac3fab013fa28b17"
+        },
+        "meta": {
+            "latest_revision_number": 3
+        }
+    },
+    {
+        "id": "EX1e670c9c49fe4e99a2e2dc1a52f5e910",
+        "type": "extensions",
+        "attributes": {
+            "created_at": "2021-05-01T10:35:27.802Z",
+            "deleted_at": null,
+            "dirty": false,
+            "enabled": true,
+            "name": "adobe-alloy",
+            "published": false,
+            "published_at": null,
+            "revision_number": 0,
+            "updated_at": "2025-03-12T12:23:44.540Z",
+            "created_by_email": "ritegupt@adobe.com",
+            "created_by_display_name": "Ritesh Gupta",
+            "updated_by_email": "riteshg@adobe.com",
+            "updated_by_display_name": "Ritesh Virendra Gupta",
+            "delegate_descriptor_id": "adobe-alloy::extensionConfiguration::config",
+            "display_name": "Adobe Experience Platform Web SDK",
+            "review_status": "unsubmitted",
+            "version": "2.29.0",
+            "settings": "{\"instances\":[{\"name\":\"alloy\",\"sandbox\":\"first-sandbox\",\"edgeConfigId\":\"467f2831-8db8-4c2d-8b6e-42154d36ea6c\",\"stagingSandbox\":\"first-sandbox\",\"onBeforeEventSend\":\"\\n/******************************************* BEGIN PLUGIN CODE TO DEPLOY *******************************************/\\n/* Adobe Consulting Plugin: getQueryParam v4.0 (Requires AppMeasurement and pt plugin) */\\nfunction getQueryParam(b,c,d){function h(b,a){a=a.split(\\\"?\\\").join(\\\"\\u0026\\\");a=a.split(\\\"#\\\").join(\\\"\\u0026\\\");var c=a.indexOf(\\\"\\u0026\\\");if(b\\u0026\\u0026(-1\\u003cc||a.indexOf(\\\"=\\\")\\u003ec)){c=a.substring(c+1);c=c.split(\\\"\\u0026\\\");for(var d=0,k=c.length;d\\u003ck;d++){var f=c[d].split(\\\"=\\\"),e=f[1];if(f[0].toLowerCase()===b.toLowerCase())return decodeURIComponent(e||!0)}}}if(\\\"-v\\\"===b)return{plugin:\\\"getQueryParam\\\",version:\\\"4.0\\\"};var a=function(){if(\\\"undefined\\\"!==typeof window.s_c_il)for(var a=0,b;a\\u003cwindow.s_c_il.length;a++)if(b=window.s_c_il[a],b._c\\u0026\\u0026\\\"s_c\\\"===b._c)return b}();\\\"undefined\\\"!==typeof a\\u0026\\u0026(a.contextData.getQueryParam=\\\"4.0\\\");if(b){c=c||\\\"\\\";d=(d||\\\"undefined\\\"!==typeof a\\u0026\\u0026a.pageURL||location.href)+\\\"\\\";(4\\u003cc.length||-1\\u003cc.indexOf(\\\"=\\\"))\\u0026\\u0026d\\u0026\\u00264\\u003ed.length\\u0026\\u0026(a=c,c=d,d=a);a=\\\"\\\";for(var g=b.split(\\\",\\\"),l=g.length,e=0;e\\u003cl;e++)b=h(g[e],d),\\\"string\\\"===typeof b?(b=-1\\u003cb.indexOf(\\\"#\\\")?b.substring(0,b.indexOf(\\\"#\\\")):b,a+=a?c+b:b):a=\\\"\\\"===a?b:a+(c+b);return a}};\\n/******************************************** END PLUGIN CODE TO DEPLOY ********************************************/\\n\\n// Modify content.xdm as necessary. There is no need to wrap the code in a function\\n// or return a value. For example:\\n//content.xdm.marketing.trackingCode = getQueryParam('cid'); \\n//content.xdm.web.webPageDetails.name = \\\"Name set w/OnBeforeEventSend\\\";\\n//content.xdm.web.webPageDetails.previousPage = adb.getPreviousValue(content.xdm.web.webPageDetails.name,'s_gpvPage');\\n//content.xdm.web.webPageDetails.previousPage = content.xdm.web.webPageDetails.name;\\n//content.xdm.marketing.trackingCode = _satellite.getVar('campaign id');\\n\\ncontent.xdm.marketing = {\\n  //'trackingCode':_satellite.getVar('campaign id')\\n  trackingCode:getQueryParam('utm')\\n}\\n\\n/* For Error Pages */\\nif(_satellite.getVar('content: page type') == \\\"error-pages\\\"){\\n    s.pageType=\\\"errorPage\\\";\\n}\\n\\n/*For Capturing Previous PageName */\\npageName = content.xdm.page.pageInfo.pageName;\\ncurrentPageName = pageName;\\npreviousPageName = _satellite.cookie.get('prevPage');\\ncontent.xdm.page.pageInfo.prevPage = previousPageName;\\n_satellite.cookie.set('prevPage',currentPageName);\\n\\n/For Capturing UTM */\\nif(_satellite.getVar('Campaign:Source')) {\\n  content.xdm.web.webPageDetails.utm_source = _satellite.getVar('Campaign:Source');\\n}\\nif(_satellite.getVar('Campaign:Medium')) {\\n  content.xdm.web.webPageDetails.utm_medium = _satellite.getVar('Campaign:Medium');\\n}\\nif(_satellite.getVar('Campaign:Term')) {\\n  content.xdm.web.webPageDetails.utm_term = _satellite.getVar('Campaign:Term');\\n}\\n\",\"developmentSandbox\":\"first-sandbox\",\"stagingEdgeConfigId\":\"467f2831-8db8-4c2d-8b6e-42154d36ea6c\",\"clickCollectionEnabled\":false,\"developmentEdgeConfigId\":\"467f2831-8db8-4c2d-8b6e-42154d36ea6c\",\"personalizationStorageEnabled\":true}]}"
+        },
+        "relationships": {
+            "libraries": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1e670c9c49fe4e99a2e2dc1a52f5e910/libraries"
+                }
+            },
+            "revisions": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1e670c9c49fe4e99a2e2dc1a52f5e910/revisions"
+                }
+            },
+            "notes": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1e670c9c49fe4e99a2e2dc1a52f5e910/notes"
+                }
+            },
+            "property": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1e670c9c49fe4e99a2e2dc1a52f5e910/property"
+                },
+                "data": {
+                    "id": "PRe9404afeadee4bc9a888a659da6a4050",
+                    "type": "properties"
+                }
+            },
+            "origin": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1e670c9c49fe4e99a2e2dc1a52f5e910/origin"
+                },
+                "data": {
+                    "id": "EX1e670c9c49fe4e99a2e2dc1a52f5e910",
+                    "type": "extensions"
+                }
+            },
+            "updated_with_extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1e670c9c49fe4e99a2e2dc1a52f5e910/updated_with_extension_package"
+                },
+                "data": {
+                    "id": "EP9b2d0d56e6f54e59b8eeea740ab515a3",
+                    "type": "extension_packages"
+                }
+            },
+            "extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX1e670c9c49fe4e99a2e2dc1a52f5e910/extension_package"
+                },
+                "data": {
+                    "id": "EP9b2d0d56e6f54e59b8eeea740ab515a3",
+                    "type": "extension_packages"
+                }
+            }
+        },
+        "links": {
+            "property": "https://reactor.adobe.io/properties/PRe9404afeadee4bc9a888a659da6a4050",
+            "origin": "https://reactor.adobe.io/extensions/EX1e670c9c49fe4e99a2e2dc1a52f5e910",
+            "self": "https://reactor.adobe.io/extensions/EX1e670c9c49fe4e99a2e2dc1a52f5e910",
+            "extension_package": "https://reactor.adobe.io/extension_packages/EP9b2d0d56e6f54e59b8eeea740ab515a3",
+            "latest_extension_package": "https://reactor.adobe.io/extension_packages/EP9b2d0d56e6f54e59b8eeea740ab515a3"
+        },
+        "meta": {
+            "latest_revision_number": 41
+        }
+    },
+    {
+        "id": "EX19a26f8b9d7f4e1293e31ee80a049034",
+        "type": "extensions",
+        "attributes": {
+            "created_at": "2021-05-01T10:33:37.796Z",
+            "deleted_at": null,
+            "dirty": false,
+            "enabled": true,
+            "name": "core",
+            "published": false,
+            "published_at": null,
+            "revision_number": 0,
+            "updated_at": "2022-05-09T09:01:19.726Z",
+            "created_by_email": "ritegupt@adobe.com",
+            "created_by_display_name": "Ritesh Gupta",
+            "updated_by_email": "ritesh@thelearningproject.in",
+            "updated_by_display_name": "Ritesh Learning",
+            "delegate_descriptor_id": "core::extensionConfiguration::config",
+            "display_name": "Core",
+            "review_status": "unsubmitted",
+            "version": "3.3.0",
+            "settings": "{}"
+        },
+        "relationships": {
+            "libraries": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX19a26f8b9d7f4e1293e31ee80a049034/libraries"
+                }
+            },
+            "revisions": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX19a26f8b9d7f4e1293e31ee80a049034/revisions"
+                }
+            },
+            "notes": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX19a26f8b9d7f4e1293e31ee80a049034/notes"
+                }
+            },
+            "property": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX19a26f8b9d7f4e1293e31ee80a049034/property"
+                },
+                "data": {
+                    "id": "PRe9404afeadee4bc9a888a659da6a4050",
+                    "type": "properties"
+                }
+            },
+            "origin": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX19a26f8b9d7f4e1293e31ee80a049034/origin"
+                },
+                "data": {
+                    "id": "EX19a26f8b9d7f4e1293e31ee80a049034",
+                    "type": "extensions"
+                }
+            },
+            "updated_with_extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX19a26f8b9d7f4e1293e31ee80a049034/updated_with_extension_package"
+                },
+                "data": {
+                    "id": "EPd22815afd48447aa955be6a3a012e3b5",
+                    "type": "extension_packages"
+                }
+            },
+            "extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX19a26f8b9d7f4e1293e31ee80a049034/extension_package"
+                },
+                "data": {
+                    "id": "EPd22815afd48447aa955be6a3a012e3b5",
+                    "type": "extension_packages"
+                }
+            }
+        },
+        "links": {
+            "property": "https://reactor.adobe.io/properties/PRe9404afeadee4bc9a888a659da6a4050",
+            "origin": "https://reactor.adobe.io/extensions/EX19a26f8b9d7f4e1293e31ee80a049034",
+            "self": "https://reactor.adobe.io/extensions/EX19a26f8b9d7f4e1293e31ee80a049034",
+            "extension_package": "https://reactor.adobe.io/extension_packages/EPd22815afd48447aa955be6a3a012e3b5",
+            "latest_extension_package": "https://reactor.adobe.io/extension_packages/EPdea2007e025e4854a6b4ed545e844745"
+        },
+        "meta": {
+            "latest_revision_number": 3,
+            "upgrade_extension_package_id": "EPdea2007e025e4854a6b4ed545e844745"
+        }
+    }
+
+    {
+        "id": "EX744c910e9a494d79b64979e453dd87fe",
+        "type": "extensions",
+        "attributes": {
+            "created_at": "2025-03-17T08:29:31.133Z",
+            "deleted_at": null,
+            "dirty": false,
+            "enabled": true,
+            "name": "adobe-alloy",
+            "published": false,
+            "published_at": null,
+            "revision_number": 0,
+            "updated_at": "2025-03-17T08:29:31.133Z",
+            "created_by_email": "riteshg@adobe.com",
+            "created_by_display_name": "Ritesh Virendra Gupta",
+            "updated_by_email": "riteshg@adobe.com",
+            "updated_by_display_name": "Ritesh Virendra Gupta",
+            "delegate_descriptor_id": "adobe-alloy::extensionConfiguration::config",
+            "display_name": "Adobe Experience Platform Web SDK",
+            "review_status": "unsubmitted",
+            "version": "2.29.0",
+            "settings": "{\"instances\":[{\"name\":\"alloy\",\"sandbox\":\"prod\",\"edgeConfigId\":\"03adbb5d-6504-4f01-8617-f93a88ab8e85\",\"stagingSandbox\":\"prod\",\"developmentSandbox\":\"prod\",\"stagingEdgeConfigId\":\"03adbb5d-6504-4f01-8617-f93a88ab8e85\",\"developmentEdgeConfigId\":\"03adbb5d-6504-4f01-8617-f93a88ab8e85\"}],\"components\":{\"eventMerge\":false}}"
+        },
+        "relationships": {
+            "libraries": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX744c910e9a494d79b64979e453dd87fe/libraries"
+                }
+            },
+            "revisions": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX744c910e9a494d79b64979e453dd87fe/revisions"
+                }
+            },
+            "notes": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX744c910e9a494d79b64979e453dd87fe/notes"
+                }
+            },
+            "property": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX744c910e9a494d79b64979e453dd87fe/property"
+                },
+                "data": {
+                    "id": "PRd43f9bf4ddd44411b8da8c5e622db2c0",
+                    "type": "properties"
+                }
+            },
+            "origin": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX744c910e9a494d79b64979e453dd87fe/origin"
+                },
+                "data": {
+                    "id": "EX744c910e9a494d79b64979e453dd87fe",
+                    "type": "extensions"
+                }
+            },
+            "updated_with_extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX744c910e9a494d79b64979e453dd87fe/updated_with_extension_package"
+                },
+                "data": {
+                    "id": "EP9b2d0d56e6f54e59b8eeea740ab515a3",
+                    "type": "extension_packages"
+                }
+            },
+            "extension_package": {
+                "links": {
+                    "related": "https://reactor.adobe.io/extensions/EX744c910e9a494d79b64979e453dd87fe/extension_package"
+                },
+                "data": {
+                    "id": "EP9b2d0d56e6f54e59b8eeea740ab515a3",
+                    "type": "extension_packages"
+                }
+            }
+        },
+        "links": {
+            "property": "https://reactor.adobe.io/properties/PRd43f9bf4ddd44411b8da8c5e622db2c0",
+            "origin": "https://reactor.adobe.io/extensions/EX744c910e9a494d79b64979e453dd87fe",
+            "self": "https://reactor.adobe.io/extensions/EX744c910e9a494d79b64979e453dd87fe",
+            "extension_package": "https://reactor.adobe.io/extension_packages/EP9b2d0d56e6f54e59b8eeea740ab515a3",
+            "latest_extension_package": "https://reactor.adobe.io/extension_packages/EP9b2d0d56e6f54e59b8eeea740ab515a3"
+        },
+        "meta": {
+            "latest_revision_number": 1
+        }
+    }
+]

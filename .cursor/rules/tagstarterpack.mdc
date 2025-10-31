@@ -1,0 +1,10 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+
+# Your rule content
+
+- Don't make any further modifications to existing codebase by yourself
+- Always work within the defined scope
